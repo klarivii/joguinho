@@ -14,6 +14,7 @@ import javafx.stage.Stage;
 public class PrimaryController {
 
     @FXML
+
     private StackPane root;
 
     @FXML
@@ -44,5 +45,7 @@ public class PrimaryController {
 
         stage.setScene(new Scene(tela));
         stage.show();
+    private void switchToSecondary() throws IOException {
+       
     }
 }
