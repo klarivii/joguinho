@@ -14,7 +14,6 @@ import javafx.stage.Stage;
 public class PrimaryController {
 
     @FXML
-
     private StackPane root;
 
     @FXML
@@ -22,30 +21,13 @@ public class PrimaryController {
 
     @FXML
     public void initialize() {
-
-        // Faz o fundo acompanhar o tamanho da janela
-        telaPrincipal.fitWidthProperty()
-                .bind(root.widthProperty());
-
-        telaPrincipal.fitHeightProperty()
-                .bind(root.heightProperty());
+        telaPrincipal.fitWidthProperty().bind(root.widthProperty());
+        telaPrincipal.fitHeightProperty().bind(root.heightProperty());
     }
 
     @FXML
     private void abrirSecondary(ActionEvent event) throws IOException {
 
-        Parent tela = FXMLLoader.load(
-            getClass().getResource(
-                "/com/mycompany/joguinho/secondary.fxml"
-            )
-        );
-
-        Stage stage = (Stage) ((Node) event.getSource())
-                .getScene().getWindow();
-
-        stage.setScene(new Scene(tela));
-        stage.show();
-    private void switchToSecondary() throws IOException {
-       
+       App.setRoot("secondary");
     }
 }
